@@ -1,0 +1,20 @@
+{
+	"loading_priority": 1,
+	"powers": [
+		"llight:phantom/leapsbounds",
+		"llight:phantom/insomnia",
+		"origins:phantomize",
+		"origins:translucent",
+		"origins:phasing",
+		"origins:invisibility",
+		"origins:burn_in_daylight",
+		"origins:hunger_over_time",
+		"origins:fragile",
+		"origins:phantomize_overlay"
+	],
+	"icon": "minecraft:phantom_membrane",
+	"order": 20,
+	"impact": 3,
+	"name": "Phantom",
+	"description": "As half-human and half-phantom beings, these creatures can switch between a Phantom and a normal form."
+}

@@ -1,0 +1,23 @@
+{
+    "name": "Starcatcher",
+    "description": "Thrusted from your world after it was ravaged by Sol, you swam through the stars and consumed celestial dust as your only sustenance. The chaos has moulded you strong.",
+    "powers": [
+        "llight:starcatcher/among_the_stars",
+        "llight:starcatcher/blast_off",
+        "llight:starcatcher/eject_pod",
+        "llight:starcatcher/ufo",
+        "llight:starcatcher/feels_like_home",
+        "llight:starcatcher/nothing_to_hide",
+        "llight:starcatcher/alien",
+        "llight:starcatcher/starfall",
+        "llight:starcatcher/unwieldy",
+        "llight:starcatcher/ungodly",
+        "llight:starcatcher/alienated",
+        "llight:starcatcher/celestial_diet"
+    ],
+    "icon": {
+        "item": "minecraft:nether_star"
+    },
+    "impact": 3,
+    "order": 27
+}

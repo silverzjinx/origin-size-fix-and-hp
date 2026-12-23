@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "vintagedelight:cheese_burger",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:deluxe_burger",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:stuffed_burrito",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:ghostly_chili",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:pad_thai",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:salted_cod",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:salted_salmon",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:surstromming",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:meat_pizza_slice",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:meat_pizza",
+      "required": false
+    }
+  ]
+}

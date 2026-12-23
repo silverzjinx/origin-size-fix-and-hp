@@ -1,0 +1,19 @@
+{
+	"powers": [
+		"llight:goolian/boing_boing",
+		"llight:goolian/fragmentation",
+		"llight:goolian/soluble",
+		"llight:goolian/super_squishy",
+		"llight:goolian/soak_it_all",
+		"llight:goolian/croaked",
+		"llight:goolian/clear_headed",
+		"llight:goolian/goopy_hands",
+		"llight:goolian/fall_immunity",
+		"llight:goolian/passive_slimes"
+	],
+	"icon": "minecraft:slime_block",
+	"order": 14,
+	"impact": 3,
+	"name": "Goolian",
+	"description": "Slimer"
+}

@@ -1,0 +1,21 @@
+{
+	"powers": [
+		"llight:rockhopper/happy_feet",
+		"llight:rockhopper/smooth_criminal",
+		"llight:rockhopper/believe_swim",
+		"llight:rockhopper/torpedo",
+		"llight:rockhopper/little_blue",
+		"llight:rockhopper/insulating_feathers",
+		"llight:rockhopper/believe_fly",
+		"llight:rockhopper/global_warming",
+		"llight:rockhopper/pescatarian",
+		"llight:rockhopper/aquatic_group",
+		"llight:rockhopper/extra_breath",
+		"llight:rockhopper/no_elytra"
+	],
+	"icon": "minecraft:blue_ice",
+	"order": 23,
+	"impact": 2,
+	"name": "Rockhopper",
+	"description": "Little guy on and under the ice."
+}

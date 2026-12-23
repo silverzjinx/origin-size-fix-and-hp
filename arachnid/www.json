@@ -1,0 +1,82 @@
+{
+    "name": "World Wide Web",
+    "description": "Goddess of fate sends her regards, cast her webs far and wide.",
+    "type": "origins:active_self",
+    "entity_action": {
+        "type": "origins:and",
+        "actions": [
+            {
+                "type": "origins:play_sound",
+                "sound": "minecraft:entity.spider.hurt",
+                "volume": 1
+            },
+            {
+                "type": "origins:area_of_effect",
+                "radius": 12,
+                "shape": "sphere",
+                "bientity_action": {
+                    "type": "origins:target_action",
+                    "action": {
+                        "type": "origins:and",
+                        "actions": [
+                            {
+                                "type": "origins:block_action_at",
+                                "block_action": {
+                                    "type": "origins:area_of_effect",
+                                    "radius": 1,
+                                    "shape": "cube",
+                                    "block_action": {
+                                        "type": "origins:and",
+                                        "actions": [
+                                            {
+                                                "type": "origins:set_block",
+                                                "block": "minecraft:cobweb"
+                                            }
+                                        ]
+                                    },
+                                    "block_condition": {
+                                        "type": "origins:movement_blocking",
+                                        "inverted": true
+                                    }
+                                }
+                            },
+                            {
+                                "type": "origins:spawn_entity",
+                                "entity_type": "minecraft:armor_stand",
+                                "entity_action": {
+                                    "type": "origins:and",
+                                    "actions": [
+                                        {
+                                            "type": "origins:execute_command",
+                                            "command": "power grant @s llight:arachnid/clear_web"
+                                        },
+                                        {
+                                            "type": "origins:execute_command",
+                                            "command": "data merge entity @s {Invulnerable:1b, Marker:1b}"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            }
+        ]
+    },
+    "cooldown": 800,
+    "key": {
+        "key": "key.origins.secondary_active"
+    },
+    "hud_render": {
+        "should_render": true,
+        "sprite_location": "origins:textures/gui/community/huang/resource_bar_01.png",
+        "bar_index": 9
+    },
+    "badges": [
+    {
+      "type": "origins:keybind",
+      "text": "Pressing %s will trap all entities in a 12 block radius in a temporary 3x2x3 box of webs.\nThe webs persist for 17 seconds and this ability takes 40 seconds to recharge.",
+      "sprite": "origins:textures/gui/badge/active.png"
+    }
+  ]
+}

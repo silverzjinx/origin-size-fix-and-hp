@@ -1,0 +1,20 @@
+
+{
+  "powers": [
+    "llight:rootin/plantfood",
+    "llight:rootin/sticky_tendrils",
+    "llight:rootin/earthen",
+    "llight:rootin/turnip",
+    "llight:rootin/grounded",
+    "llight:rootin/terra",
+    "llight:rootin/vegetarian",
+    "llight:rootin/flammability"
+  ],
+  "order": 24,
+  "impact": 1,
+  "icon": {
+    "item": "minecraft:beetroot_seeds"
+  },
+  "name": "Rootin",
+  "description": "Deeply connected with the grove, those of rooted descent are nearly bound to the flora they inhabit themselves in, and reap their benefits with respect."
+}

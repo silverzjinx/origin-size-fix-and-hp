@@ -1,0 +1,17 @@
+{
+	"loading_priority": 1,
+	"powers": [
+		"llight:elytrian/jetstream",
+		"origins:elytra",
+		"origins:launch_into_air",
+		"origins:aerial_combatant",
+		"origins:light_armor",
+		"origins:claustrophobia",
+		"origins:more_kinetic_damage"
+	],
+	"icon": "minecraft:elytra",
+	"order": 11,
+	"impact": 1,
+	"name": "Elytrian",
+	"description": "Often flying around in the winds, Elytrians are uncomfortable when they don't have enough space above their head."
+}

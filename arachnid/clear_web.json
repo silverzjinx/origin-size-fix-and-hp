@@ -1,0 +1,24 @@
+{
+	"hidden": true,
+	"type": "origins:multiple",
+	"invisibility": {
+		"type": "origins:invisibility"
+	},
+	"self_destruct": {
+		"type": "origins:action_over_time",
+		"interval": 340,
+		"entity_action": {
+			"type": "origins:and",
+			"actions": [
+				{
+					"type": "origins:execute_command",
+					"command": "fill ~-5 ~-5 ~-5 ~5 ~5 ~5 air replace minecraft:cobweb"
+				},
+				{
+					"type": "origins:execute_command",
+					"command": "kill @s"
+				}
+			]
+		}
+	}
+}

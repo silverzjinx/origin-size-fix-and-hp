@@ -1,0 +1,56 @@
+{
+  "name": "Slop...",
+  "description": "Your body is weak and these horns are awkward. You take slightly more damage, stand only one block tall, and cannot wear helmets.",
+  "type": "origins:multiple",
+
+  "fragile": {
+    "type": "origins:modify_damage_taken",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": 0.15
+    }
+  },
+
+  "no_helmet": {
+    "type": "origins:restrict_armor",
+    "head": {
+      "type": "origins:armor_value",
+      "comparison": ">=",
+      "compare_to": 0
+    }
+  },
+
+  "height": {
+    "type": "origins:action_on_callback",
+
+    "entity_action_chosen": {
+      "type": "origins:execute_command",
+      "command": "scale set pehkui:height 0.5556 @s",
+      "permission_level": 4
+    },
+
+    "entity_action_added": {
+      "type": "origins:execute_command",
+      "command": "scale set pehkui:height 0.5556 @s",
+      "permission_level": 4
+    },
+
+    "entity_action_respawned": {
+      "type": "origins:execute_command",
+      "command": "scale set pehkui:height 0.5556 @s",
+      "permission_level": 4
+    },
+
+    "entity_action_lost": {
+      "type": "origins:execute_command",
+      "command": "scale reset pehkui:height @s",
+      "permission_level": 4
+    },
+
+    "entity_action_removed": {
+      "type": "origins:execute_command",
+      "command": "scale reset pehkui:height @s",
+      "permission_level": 4
+    }
+  }
+}

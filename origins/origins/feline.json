@@ -1,0 +1,21 @@
+{
+	"loading_priority": 1,
+	"powers": [
+        "llight:feline/size",
+        "llight:feline/attack",
+        "llight:feline/hunter",
+        "llight:feline/invis",
+		"origins:fall_immunity",
+		"origins:sprint_jump",
+		"origins:velvet_paws",
+		"origins:nine_lives",
+		"origins:weak_arms",
+		"origins:scare_creepers",
+		"origins:cat_vision"
+	],
+	"icon": "minecraft:orange_wool",
+	"order": 13,
+	"impact": 2,
+	"name": "Feline",
+	"description": "With their cat-like appearance, the Feline scare creepers away. With the dexterity of cats, they always land safely on their feet.\n[Size - 1.3 Blocks]"
+}

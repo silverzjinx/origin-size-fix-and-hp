@@ -1,0 +1,16 @@
+{
+	"powers": [
+		"llight:passeri/flappy_bird",
+		"llight:passeri/tweeter",
+		"llight:passeri/pick_pocket",
+		"llight:passeri/rio",
+		"llight:passeri/pygmy_puff",
+		"llight:passeri/shoulder_ride",
+        "llight:passeri/slow_falling"
+	],
+	"icon": "minecraft:melon_seeds",
+	"order": 19,
+	"impact": 2,
+	"name": "Passeri",
+	"description": "Your music fills many jungles with joy, spreading whimsy with every flap of your wings!"
+}

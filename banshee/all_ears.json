@@ -1,0 +1,77 @@
+{
+  "name": "I am all ears.",
+  "description": "Your sight is heavily limited, but your other senses compensate. Entities beyond 8 blocks are invisible unless affected by Darkness or Glowing. You are immune to Darkness and see without color.",
+  "type": "origins:multiple",
+
+  "hide_entities": {
+    "type": "origins:prevent_entity_render",
+    "bientity_condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:distance",
+          "comparison": ">",
+          "compare_to": 8.0
+        },
+        {
+          "type": "origins:distance",
+          "comparison": "==",
+          "compare_to": 0.0,
+          "inverted": true
+        },
+        {
+          "type": "origins:target_condition",
+          "condition": {
+            "type": "origins:glowing",
+            "inverted": true
+          }
+        }
+      ]
+    }
+  },
+
+  "darkness_reveal": {
+    "type": "origins:action_over_time",
+    "interval": 5,
+    "entity_action": {
+      "type": "origins:area_of_effect",
+      "radius": 96,
+      "shape": "sphere",
+      "include_actor": false,
+      "bientity_condition": {
+        "type": "origins:target_condition",
+        "condition": {
+          "type": "origins:status_effect",
+          "effect": "minecraft:darkness"
+        }
+      },
+      "bientity_action": {
+        "type": "origins:target_action",
+        "action": {
+          "type": "origins:apply_effect",
+          "effect": {
+            "effect": "minecraft:glowing",
+            "duration": 10,
+            "amplifier": 0,
+            "is_ambient": true,
+            "show_particles": false,
+            "show_icon": false
+          }
+        }
+      }
+    }
+  },
+
+  "darkness_immunity": {
+    "type": "origins:effect_immunity",
+    "effects": [
+      "minecraft:darkness"
+    ]
+  },
+
+  "colorblind": {
+    "type": "origins:shader",
+    "shader": "minecraft:shaders/post/desaturate.json",
+    "toggleable": false
+  }
+}

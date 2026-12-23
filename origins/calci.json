@@ -1,0 +1,18 @@
+{
+    "powers": [
+        "llight:calci/sponge_substance",
+         "llight:calci/mineral_makeup",
+        "llight:calci/exoskeleton",
+        "llight:calci/spooky",
+        "llight:calci/ossivore",
+        "llight:calci/dry",
+        "llight:calci/inorganic"
+    ],
+    "order": 6,
+    "impact": 1,
+    "icon": {
+        "item": "minecraft:bone"
+    },
+    "name": "Calci",
+    "description": "While one of the tougher materials around, the substance of bones doesn't make for a flawless speciation."
+}

@@ -1,0 +1,15 @@
+{
+	"powers": [
+		"llight:karokan/vertically_challenged",
+		"llight:karokan/carapace",
+		"llight:karokan/carcinisation",
+		"llight:karokan/fiddler",
+		"llight:karokan/crabby",
+		"llight:karokan/aquatic_group"
+	],
+	"icon": "minecraft:kelp",
+	"order": 16,
+	"impact": 3,
+	"name": "Karokans",
+	"description": "A crustacean found on beaches and in trenches, your hardy people survive in just about every scenario."
+}

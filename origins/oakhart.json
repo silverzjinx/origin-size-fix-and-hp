@@ -1,0 +1,21 @@
+{
+ "powers": [
+  "llight:oakhart/lux",
+  "llight:oakhart/springbuck",
+  "llight:oakhart/biophilic",
+  "llight:oakhart/photosynthesis",
+  "llight:oakhart/umbra",
+  "llight:oakhart/headlights",
+  "llight:oakhart/phytomania",
+  "llight:oakhart/cryptid",
+  "llight:oakhart/eden",
+  "llight:oakhart/chop_chop",
+  "llight:oakhart/brushfire",
+  "llight:oakhart/pale_echoes"
+],
+  "icon": "minecraft:creaking_heart",
+  "order": 17,
+  "impact": 2,
+  "name": "Oakhart",
+  "description": "This aptly named species is often seen flitting just out of sight among the foliage, a majestic product of the forest they are as quick to flee as they are volatile at nightfall."
+}   

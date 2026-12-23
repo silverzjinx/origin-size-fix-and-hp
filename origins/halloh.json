@@ -1,0 +1,17 @@
+{
+    "powers": [
+        "llight:halloh/explusion",
+        "llight:halloh/lullaby",
+        "llight:halloh/infinite",
+        "llight:halloh/radiant_resistance",
+        "llight:halloh/relative_lumination",
+        "llight:halloh/photonic"
+    ],
+    "order": 15,
+    "impact": 3,
+    "icon": {
+        "item": "minecraft:glow_ink_sac"
+    },
+    "name": "Halloh",
+    "description": "A hollow and fragile container for lumen-essence, born of places of light and dark such as the Lush Caves, dependent upon its stored photons to live."
+}

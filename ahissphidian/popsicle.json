@@ -1,0 +1,41 @@
+{
+  "name": "Popsicle",
+  "description": "Your cold-blooded body struggles in freezing climates. In cold biomes you are weakened, and freezing damage hurts twice as much.",
+  "type": "origins:multiple",
+
+  "cold_weakness": {
+    "type": "origins:stacking_status_effect",
+    "min_stacks": 0,
+    "max_stacks": 1,
+    "duration_per_stack": 20,
+    "tick_rate": 10,
+    "effect": {
+      "effect": "minecraft:weakness",
+      "amplifier": 0,
+      "is_ambient": true,
+      "show_particles": false,
+      "show_icon": true
+    },
+    "condition": {
+      "type": "origins:biome",
+      "condition": {
+        "type": "origins:temperature",
+        "comparison": "<=",
+        "compare_to": 0.15
+      }
+    }
+  },
+
+"freeze_vulnerability": {
+  "type": "origins:modify_damage_taken",
+  "damage_condition": {
+    "type": "origins:in_tag",
+    "tag": "minecraft:is_freezing"
+  },
+  "modifier": {
+    "name": "Ahissphidian Freeze Vulnerability",
+    "operation": "multiply_total",
+    "value": 1.0
+  }
+}
+}

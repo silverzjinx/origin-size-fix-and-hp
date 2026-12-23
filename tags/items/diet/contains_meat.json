@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#origins:meat",
+      "required": false
+    },
+    "#llight:diet/meat/vanilla",
+    "#llight:diet/meat/farmers_delight",
+    "#llight:diet/meat/miners_delight",
+    "#llight:diet/meat/cultural_delights",
+    "#llight:diet/meat/naturalist",
+    "#llight:diet/meat/vintage_delight"
+  ]
+}

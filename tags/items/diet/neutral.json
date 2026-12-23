@@ -1,0 +1,82 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:bread",
+    "minecraft:egg",
+    "minecraft:milk_bucket",
+    "#forge:bread",
+    "#forge:eggs",
+    {
+      "id": "farmersdelight:fried_egg",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:egg_sandwich",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fried_rice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:milk_bottle",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:onion_soup",
+      "required": false
+    },
+    {
+      "id": "miners_delight:milk_cup",
+      "required": false
+    },
+    {
+      "id": "miners_delight:silverfish_eggs",
+      "required": false
+    },
+    {
+      "id": "miners_delight:weird_caviar",
+      "required": false
+    },
+    {
+      "id": "naturalist:duck_egg",
+      "required": false
+    },
+    {
+      "id": "naturalist:cooked_egg",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:pickled_egg",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:century_egg",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:nut_milk_bottle",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candy",
+      "required": false
+    },
+    {
+      "id": "hauntedharvest:candy_corn",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:egg_roll",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:tamago",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:tortilla",
+      "required": false
+    }
+  ]
+}

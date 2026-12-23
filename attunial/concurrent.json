@@ -1,0 +1,22 @@
+{
+  "type": "origins:disable_regen",
+  "condition": {
+    "type": "origins:and",
+    "conditions": [
+      {
+        "type": "origins:resource",
+        "resource": "moving:state_horizontally",
+        "comparison": "==",
+        "compare_to": 0
+      },
+      {
+        "type": "origins:resource",
+        "resource": "moving:state_vertically",
+        "comparison": "==",
+        "compare_to": 0
+      }
+    ]
+  },
+  "name": "§4§nConcurrent",
+  "description": "Functions of your body are unnaturally synced so that to regenerate naturally, you must be moving."
+}

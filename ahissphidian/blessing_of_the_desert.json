@@ -1,0 +1,6 @@
+{
+  "name": "Blessing of the Desert",
+  "description": "The desert's curse holds no power over you. You are immune to Curse of the Desert.",
+  "type": "origins:effect_immunity",
+  "effect": "cataclysm:curse_of_desert"
+}

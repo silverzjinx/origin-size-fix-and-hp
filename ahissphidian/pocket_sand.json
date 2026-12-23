@@ -1,0 +1,25 @@
+{
+  "name": "Pocket Sand",
+  "description": "Special indents in your scales allow you to store sand. Press [Primary] to launch a small sandstorm in front of you.",
+  "type": "origins:fire_projectile",
+
+  "entity_type": "cataclysm:sandstorm_projectile",
+
+  "cooldown": 60,
+
+  "hud_render": {
+    "should_render": true,
+    "sprite_location": "origins:textures/gui/resource_bar.png",
+    "bar_index": 4
+  },
+
+  "count": 1,
+  "speed": 1.2,
+  "divergence": 0.0,
+
+  "tag": "{damage:6.0f,state:1}",
+
+  "key": {
+    "key": "key.origins.primary_active"
+  }
+}

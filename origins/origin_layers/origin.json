@@ -1,0 +1,29 @@
+{
+    "origins": [
+        "llight:rootin",
+        "llight:bunnion",
+        "llight:calci",
+        "llight:choriun",
+        "llight:coralin",
+        "llight:attunial",
+        "llight:halloh",
+        "llight:dweller",
+        "llight:detritu",
+        "llight:rockhopper",
+        "llight:lycan",
+        "llight:passeri",
+        "llight:karokan",
+        "llight:goolian",
+        "llight:pterra",
+        "llight:ramling",
+        "llight:sculkan",
+        "llight:starcatcher",
+        "llight:ninimbus",
+        "llight:oakhart",
+        "llight:ahissphidian",
+        "llight:banshee",
+        "llight:tundrex"
+    ],
+    "replace": false,
+    "allow_random": true
+}

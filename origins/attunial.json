@@ -1,0 +1,18 @@
+{
+    "powers": [
+        "llight:attunial/ground_current",
+        "llight:attunial/conductivity",
+        "llight:attunial/kachow",
+        "llight:attunial/thundah",
+        "llight:attunial/oxidization",
+        "llight:attunial/concurrent",
+        "moving:state"
+    ],
+    "order": 2,
+    "impact": 2,
+    "icon": {
+        "item": "minecraft:copper_ingot"
+    },
+    "name": "Attunial",
+    "description": "With veins of copper and a pace of lightning, the attuned are rapid both in movement and lifespan."
+} 

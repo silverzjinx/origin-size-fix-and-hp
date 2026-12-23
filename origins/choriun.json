@@ -1,0 +1,19 @@
+{
+    "name": "Choriun",
+    "description": "A humanoid structure of the Chorus of the End, the Choriun are in a state of harmony with matter itself, allowing the manipulation of reality itself.",
+    "powers": [
+        "llight:choriun/storage_fabrication",
+        "llight:choriun/phantasmality",
+        "llight:choriun/replace_pearl",
+        "llight:choriun/shifty_eyes",
+        "llight:choriun/void",
+        "llight:choriun/wiltering",
+        "llight:choriun/atomic_fragility",
+        "llight:choriun/chorus_attack"
+    ],
+    "icon": {
+        "item": "minecraft:chorus_fruit"
+    },
+    "order": 8,
+    "impact": 2
+}

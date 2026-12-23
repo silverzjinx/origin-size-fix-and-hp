@@ -1,0 +1,82 @@
+{
+  "name": "Birds of a Feather",
+  "description": "After taking damage, you panic for a bit.",
+  "type": "origins:multiple",
+  "timer": {
+    "type": "origins:resource",
+    "min": 0,
+    "max": 80,
+    "hud_render": {
+      "should_render": false
+    }
+  },
+  "trigger": {
+    "type": "origins:self_action_when_hit",
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:change_resource",
+          "resource": "*:*_timer",
+          "change": 80
+        },
+        {
+          "type": "origins:apply_effect",
+          "effects": [
+            {
+              "effect": "minecraft:speed",
+              "duration": 80,
+              "amplifier": 0,
+              "show_particles": false,
+              "show_icon": true
+            }
+          ]
+        }
+      ]
+    },
+    "cooldown": 100,
+    "damage_condition": {
+      "type": "origins:amount",
+      "comparison": ">",
+      "compare_to": 0
+    }
+  },
+  "timer_decrease": {
+    "type": "origins:action_over_time",
+    "entity_action": {
+      "type": "origins:change_resource",
+      "resource": "*:*_timer",
+      "change": -5
+    },
+    "interval": 5,
+    "condition": {
+      "type": "origins:resource",
+      "resource": "*:*_timer",
+      "comparison": ">",
+      "compare_to": 0
+    }
+  },
+  "attack_speed": {
+    "type": "origins:conditioned_attribute",
+    "modifier": {
+      "name": "Avian panic attack speed",
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.5,
+      "operation": "multiply_base"
+    },
+    "tick_rate": 10,
+    "condition": {
+      "type": "origins:resource",
+      "resource": "*:*_timer",
+      "comparison": ">",
+      "compare_to": 0
+    }
+  },
+  "badges": [
+    {
+      "type": "origins:tooltip",
+      "text": "You will recieve a sudden boost in speed and attack speed that lasts for 4 seconds.",
+      "sprite": "origins:textures/gui/badge/info.png"
+    }
+  ]
+}

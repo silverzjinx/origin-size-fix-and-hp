@@ -1,0 +1,18 @@
+{
+	"powers": [
+		"llight:ramling/goat",
+		"llight:ramling/high_ball",
+		"llight:ramling/rambunctious",
+		"llight:ramling/sheer_heights",
+		"llight:ramling/cashmere_gucci",
+		"llight:ramling/counting_sheep",
+		"llight:ramling/dont_kid_yourself",
+		"llight:ramling/vegetarian",
+		"llight:ramling/too_peak"
+	],
+	"icon": "minecraft:goat_horn",
+	"order": 22,
+	"impact": 1,
+	"name": "Ramling",
+	"description": "THE GOAT"
+}

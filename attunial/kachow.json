@@ -1,0 +1,97 @@
+{
+    "name": "§a§nKachow",
+    "description": "Lightning clears your oxidation and briefly boosts Speed and Strength. Your next attack explodes.",
+    "type": "origins:multiple",
+    "active": {
+        "type": "origins:resource",
+        "min": 0,
+        "max": 1,
+        "start_value": 0
+    },
+    "struck": {
+        "type": "origins:action_when_damage_taken",
+        "entity_action": {
+            "type": "origins:and",
+            "actions": [
+                {
+                    "type": "origins:change_resource",
+                    "change": 1,
+                    "operation": "set",
+                    "resource": "*:*_active"
+                },
+                {
+                    "type": "origins:apply_effect",
+                    "effects": [
+                        {
+                            "amplifier": 1,
+                            "effect": "minecraft:speed",
+                            "duration": 240
+                        },
+                        {
+                            "effect": "minecraft:fire_resistance",
+                            "show_icon": false,
+                            "show_particles": false,
+                            "duration": 60
+                        }
+                    ]
+                },
+                {
+                    "type": "origins:change_resource",
+                    "change": 0,
+                    "operation": "set",
+                    "resource": "*:oxidization_hard_damage"
+                }
+            ]
+        },
+        "cooldown": 20,
+        "damage_condition": {
+            "type": "origins:in_tag",
+            "tag": "is_lightning"
+        }
+    },
+    "immunity": {
+        "type": "origins:modify_damage_taken",
+        "damage_condition": {
+            "type": "origins:in_tag",
+            "tag": "is_lightning"
+        },
+        "modifier": {
+            "operation": "set_total",
+            "value": 1
+        }
+    },
+    "explode": {
+        "type": "origins:action_on_hit",
+        "condition": {
+            "type": "origins:resource",
+            "compare_to": 1,
+            "comparison": "==",
+            "resource": "*:*_active"
+        },
+        "damage_condition": {
+            "type": "origins:projectile",
+            "inverted": true
+        },
+        "bientity_action": {
+            "type": "origins:actor_action",
+            "action": {
+                "type": "origins:and",
+                "actions": [
+                    {
+                        "type": "origins:change_resource",
+                        "change": 0,
+                        "operation": "set",
+                        "resource": "*:*_active"
+                    },
+                    {
+                        "type": "origins:explode",
+                        "power": 4,
+                        "create_fire": false,
+                        "damage_self": false,
+                        "destruction_type": "none"
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Sidewinder",
+  "description": "Your scales favor a low stance. Crouch or crawl to move faster; normal walking is 5% slower and jumps are 20% lower.",
+  "type": "origins:multiple",
+
+  "slithering_speed": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "Ahissphidian Sidewinder Speed",
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "multiply_total",
+      "value": 3.3333333
+    },
+    "condition": {
+      "type": "origins:or",
+      "conditions": [
+        {
+          "type": "origins:sneaking"
+        },
+        {
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:command",
+              "command": "execute if entity @s[nbt={Pose:\"SWIMMING\"}]",
+              "comparison": ">=",
+              "compare_to": 1
+            },
+            {
+              "type": "origins:not",
+              "condition": {
+                "type": "origins:fluid_height",
+                "fluid": "minecraft:water",
+                "comparison": ">",
+                "compare_to": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  "crawl_sprint_speed": {
+    "type": "origins:modify_swim_speed",
+    "modifier": {
+      "name": "Ahissphidian Crawl Sprint",
+      "operation": "multiply_total",
+      "value": 0.3
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:sprinting"
+        },
+        {
+          "type": "origins:not",
+          "condition": {
+            "type": "origins:fluid_height",
+            "fluid": "minecraft:water",
+            "comparison": ">",
+            "compare_to": 0.0
+          }
+        }
+      ]
+    }
+  },
+
+  "normal_speed": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "Ahissphidian Normal Speed",
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "multiply_total",
+      "value": -0.05
+    },
+    "condition": {
+      "type": "origins:not",
+      "condition": {
+        "type": "origins:or",
+        "conditions": [
+          {
+            "type": "origins:sneaking"
+          },
+          {
+            "type": "origins:and",
+            "conditions": [
+              {
+                "type": "origins:command",
+                "command": "execute if entity @s[nbt={Pose:\"SWIMMING\"}]",
+                "comparison": ">=",
+                "compare_to": 1
+              },
+              {
+                "type": "origins:not",
+                "condition": {
+                  "type": "origins:fluid_height",
+                  "fluid": "minecraft:water",
+                  "comparison": ">",
+                  "compare_to": 0.0
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+
+  "reduced_jump": {
+    "type": "origins:modify_jump",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": -0.2
+    }
+  }
+}

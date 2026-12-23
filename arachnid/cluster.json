@@ -1,0 +1,50 @@
+{
+  "name": "Cluster",
+  "description": "All spiders are passive to you.",
+  "type": "origins:multiple",
+  "callback": {
+    "type": "origins:action_on_callback",
+    "entity_action_chosen": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:execute_command",
+          "command": "team add swn-arachnids"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "team modify swn-arachnids seeFriendlyInvisibles false"
+        }
+      ]
+    },
+    "entity_action_added": {
+      "type": "origins:delay",
+      "ticks": 1,
+      "action": {
+        "type": "origins:execute_command",
+        "command": "team join swn-arachnids @s"
+      }
+    },
+    "entity_action_lost": {
+      "type": "origins:execute_command",
+      "command": "team leave @s"
+    }
+  },
+  "join_team": {
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:execute_command",
+          "command": "team join swn-arachnids @e[type=minecraft:spider]"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "team join swn-arachnids @e[type=minecraft:cave_spider]"
+        }
+      ]
+    }
+  }
+}

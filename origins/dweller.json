@@ -1,0 +1,23 @@
+
+{
+  "powers": [
+    "llight:dweller/geoseeker",
+    "llight:dweller/uncanny_build",
+    "llight:dweller/spelunk",
+    "llight:dweller/granite",
+    "llight:dweller/heavy_duty",
+    "llight:dweller/dweller_vision",
+    "llight:dweller/pressurized",
+    "llight:dweller/slim_pickings",
+    "llight:dweller/iierofey",
+    "llight:dweller/no_elytra",
+    "llight:dweller/safety_in_depths",
+    "llight:dweller/reduced_detection",
+    "llight:dweller/natural_fortune"
+  ],
+  "icon": "minecraft:pointed_dripstone",
+  "order": 7,
+  "impact": 3,
+  "name": "Dweller",
+  "description": "An ancient being accustomed to the oppressive depths, thriving where few others can survive."
+}

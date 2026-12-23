@@ -1,0 +1,19 @@
+
+{
+  "powers": [
+    "llight:bunnion/digitigrade",
+    "llight:bunnion/whitecarrot",
+    "llight:bunnion/small",
+    "llight:bunnion/spring_coiled",
+    "llight:bunnion/powerful_criticals",
+    "llight:bunnion/herbivore",
+    "llight:bunnion/short_arms"
+  ],
+  "order": 5,
+  "impact": 1,
+  "icon": {
+    "item": "minecraft:rabbit_foot"
+  },
+  "name": "Bunnion",
+  "description": "While feeble in appearance, the explosive potency and swiftness in these rabbit-like beings is unmatched."
+}

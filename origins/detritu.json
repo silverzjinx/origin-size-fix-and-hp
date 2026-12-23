@@ -1,0 +1,22 @@
+
+{
+  "powers": [
+    "llight:detritu/ancient_material",
+    "llight:detritu/crucible_heart",
+    "llight:detritu/density",
+    "llight:detritu/impenetrable",
+    "llight:detritu/frigid_fragility",
+    "llight:detritu/cobbled_knuckles",
+    "llight:detritu/ore_spawn",
+    "llight:detritu/molten_core",
+    "llight:detritu/colossal_frame",
+    "llight:detritu/blast_resistance"
+  ],
+  "order": 10,
+  "impact": 3,
+  "icon": {
+    "item": "minecraft:ancient_debris"
+  },
+  "name": "Detritu",
+  "description": "Spending eternities in the high pressure of the Nethers underground, some pockets of debris begun to form life, and of those that were able to emerge from the rock, the Detritu remain."
+}

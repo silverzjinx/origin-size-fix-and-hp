@@ -1,0 +1,25 @@
+{
+  "powers": [
+    "llight:ahissphidian/pocket_sand",
+    "llight:ahissphidian/sidewinder",
+    "llight:ahissphidian/serpentine_body",
+    "llight:ahissphidian/you_are_glass",
+    "llight:ahissphidian/sand_your_ground",
+    "llight:ahissphidian/venomous",
+    "llight:ahissphidian/deserted",
+    "llight:ahissphidian/blessing_of_the_desert",
+    "llight:ahissphidian/popsicle",
+    "llight:ahissphidian/my_tail",
+    "llight:ahissphidian/rajaks_warmth"
+  ],
+
+  "icon": {
+    "item": "minecraft:chiseled_sandstone"
+  },
+
+  "impact": 3,
+
+  "name": "Ahissphidian",
+
+  "description": "Serpentine folk that dwell in the hot dunes, they are perfectly suited to survive in the desert. These proud creatures slither around their home of sand."
+}

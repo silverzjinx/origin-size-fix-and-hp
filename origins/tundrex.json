@@ -1,0 +1,17 @@
+{
+	"name": "Tundrex",
+	"description": "Heavy, bulky beasts from the ice-cold tundras. These creatures live in one of the harshest climates on Terra, their isolated and lonely existences are proven only due to the numerous stories told by humans about this near-legendary being.",
+	"impact": 2,
+	"icon": {
+		"item": "windswept:icicles"
+	},
+	"powers": [
+		"llight:tundrex/hoarfrost",
+		"llight:tundrex/battering_snow",
+		"llight:tundrex/snowshoes",
+		"llight:tundrex/ample",
+		"llight:tundrex/blubber",
+		"llight:tundrex/hypercarnivore",
+		"llight:tundrex/shaved_ice"
+	]
+}

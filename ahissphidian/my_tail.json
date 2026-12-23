@@ -1,0 +1,325 @@
+{
+  "name": "My Tail!",
+  "description": "Your thick tail halves the armor provided by leggings and boots.",
+  "type": "origins:multiple",
+
+  "legs_1": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Legs 1",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -0.5
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 1
+      }
+    }
+  },
+
+  "legs_2": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Legs 2",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -1.0
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 2
+      }
+    }
+  },
+
+  "legs_3": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Legs 3",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -1.5
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 3
+      }
+    }
+  },
+
+  "legs_4": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Legs 4",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -2.0
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 4
+      }
+    }
+  },
+
+  "legs_5": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Legs 5",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -2.5
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 5
+      }
+    }
+  },
+
+  "legs_6": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Legs 6",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -3.0
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 6
+      }
+    }
+  },
+
+  "legs_7": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Legs 7",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -3.5
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 7
+      }
+    }
+  },
+
+  "legs_8": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Legs 8",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -4.0
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 8
+      }
+    }
+  },
+
+  "legs_9": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Legs 9",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -4.5
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 9
+      }
+    }
+  },
+
+  "legs_10": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Legs 10",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -5.0
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 10
+      }
+    }
+  },
+
+  "feet_1": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Feet 1",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -0.5
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "feet",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 1
+      }
+    }
+  },
+
+  "feet_2": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Feet 2",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -1.0
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "feet",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 2
+      }
+    }
+  },
+
+  "feet_3": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Feet 3",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -1.5
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "feet",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 3
+      }
+    }
+  },
+
+  "feet_4": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Feet 4",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -2.0
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "feet",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 4
+      }
+    }
+  },
+
+  "feet_5": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Feet 5",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -2.5
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "feet",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 5
+      }
+    }
+  },
+
+  "feet_6": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "My Tail Feet 6",
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": -3.0
+    },
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "feet",
+      "item_condition": {
+        "type": "origins:armor_value",
+        "comparison": "==",
+        "compare_to": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Sand Your Ground",
+  "description": "Move 50% faster on sand and take no fall damage when landing on it. Soul sand never slows you.",
+  "type": "origins:multiple",
+
+  "sand_speed": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "Ahissphidian Sand Speed",
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "multiply_total",
+      "value": 0.5
+    },
+    "condition": {
+      "type": "origins:command",
+      "command": "execute if block ~ ~-1 ~ #llight:sand",
+      "comparison": ">=",
+      "compare_to": 1
+    }
+  },
+
+  "soft_landing": {
+    "type": "origins:modify_damage_taken",
+    "damage_condition": {
+      "type": "origins:from_falling"
+    },
+    "modifier": {
+      "operation": "multiply_total",
+      "value": -1.0
+    },
+    "condition": {
+      "type": "origins:command",
+      "command": "execute if block ~ ~-1 ~ #llight:sand",
+      "comparison": ">=",
+      "compare_to": 1
+    }
+  },
+
+  "soul_sand_stride": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 1,
+    "modifier": {
+      "name": "Ahissphidian Soul Sand Stride",
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "multiply_total",
+      "value": 1.5
+    },
+    "condition": {
+      "type": "origins:command",
+      "command": "execute if block ~ ~-1 ~ minecraft:soul_sand",
+      "comparison": ">=",
+      "compare_to": 1
+    }
+  }
+}

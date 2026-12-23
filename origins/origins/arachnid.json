@@ -1,0 +1,22 @@
+{
+  "powers": [
+    "llight:arachnid/silkshot",
+    "llight:arachnid/www",
+    "llight:arachnid/widowmaker",
+    "llight:arachnid/cluster",
+    "origins:climbing",
+    "origins:fall_immunity",
+    "origins:master_of_webs",
+    "llight:arachnid/poison_immunity",
+    "llight:arachnid/little_spider",
+    "origins:arthropod",
+    "llight:carnivore",
+    "llight:no_shield"
+  ],
+  "icon": "minecraft:cobweb",
+  "loading_priority": 1,
+  "order": 1,
+  "impact": 1,
+  "name": "Arachnid",
+  "description": "Their climbing abilities and the ability to trap their foes in spiderweb make the Arachnid perfect hunters."
+}

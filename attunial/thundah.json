@@ -1,0 +1,35 @@
+{
+    "name": "§a§nBefore the Thunda'",
+    "description": "When holding a channeling book in your offhand you will call down a lightning strike whenever you attack.",
+    "type": "origins:action_on_hit",
+    "bientity_condition": {
+        "type": "origins:actor_condition",
+        "condition": {
+            "type": "origins:equipped_item",
+            "equipment_slot": "offhand",
+            "item_condition": {
+                "type": "origins:and",
+                "conditions": [
+                    {
+                        "type": "origins:ingredient",
+                        "ingredient": {
+                            "item": "minecraft:enchanted_book"
+                        }
+                    },
+                    {
+                        "type": "origins:nbt",
+                        "nbt": "{StoredEnchantments:[{id:'minecraft:channeling'}]}"
+                    }
+                ]
+            }
+        }
+    },
+    "bientity_action": {
+        "type": "origins:target_action",
+        "action": {
+            "type": "origins:execute_command",
+            "command": "summon minecraft:lightning_bolt ~ ~ ~"
+        }
+    },
+    "cooldown": 300
+}

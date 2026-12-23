@@ -1,0 +1,16 @@
+{
+	"powers": [
+		"llight:pterra/only_mammal",
+		"llight:pterra/i_am_the_night",
+		"llight:pterra/shrieker",
+		"llight:pterra/ceiling",
+		"llight:pterra/bloodsucker",
+		"llight:pterra/immunocompetent",
+		"llight:pterra/little_brown_bat"
+	],
+	"icon": "minecraft:deepslate",
+	"order": 21,
+	"impact": 3,
+	"name": "Pterra",
+	"description": "Your familiar calls echo off the caverns known only to your people, though you frighten many, you aren't much of a threat."
+}

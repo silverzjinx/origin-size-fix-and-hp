@@ -1,0 +1,24 @@
+{
+  "powers": [
+    "llight:lycan/beowulf",
+    "llight:lycan/einars_awakening",
+    "llight:lycan/predatory_pounce",
+    "llight:lycan/lirazs_blessing",
+    "llight:lycan/part_of_the_pack",
+    "llight:lycan/wolfkin",
+    "llight:lycan/hunters_senses",
+    "llight:lycan/endurance_predator",
+    "llight:lycan/bright_eyes",
+    "llight:lycan/mans_best_friend",
+    "llight:lycan/carnivore",
+    "llight:lycan/kicked_puppy",
+    "llight:lycan/doggy_paddle",
+    "llight:lycan/unwieldy",
+    "llight:lycan/stature"
+  ],
+  "icon": "minecraft:mutton",
+  "order": 17,
+  "impact": 2,
+  "name": "Lycan",
+  "description": "Beautiful moon drunk beast, hide no more."
+}

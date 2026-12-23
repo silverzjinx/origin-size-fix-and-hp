@@ -1,0 +1,40 @@
+{
+  "name": "Bang!",
+  "description": "Your physical attacks are weaker, but your touch leaves others swallowed in darkness.",
+  "type": "origins:multiple",
+
+  "weak_melee": {
+    "type": "origins:modify_damage_dealt",
+    "damage_condition": {
+      "type": "origins:name",
+      "name": "player"
+    },
+    "modifier": {
+      "operation": "multiply_total",
+      "value": -0.3
+    }
+  },
+
+  "darkness": {
+    "type": "origins:target_action_on_hit",
+    "cooldown": 1,
+    "hud_render": {
+      "should_render": false
+    },
+    "damage_condition": {
+      "type": "origins:name",
+      "name": "player"
+    },
+    "entity_action": {
+      "type": "origins:apply_effect",
+      "effect": {
+        "effect": "minecraft:darkness",
+        "duration": 300,
+        "amplifier": 0,
+        "is_ambient": true,
+        "show_particles": false,
+        "show_icon": true
+      }
+    }
+  }
+}

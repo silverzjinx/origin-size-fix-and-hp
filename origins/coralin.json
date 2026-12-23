@@ -1,0 +1,21 @@
+{
+    "powers": [
+        "llight:coralin/species_swap",
+        "llight:coralin/hybrid_system",
+        "llight:coralin/underwater_vision",
+        "llight:coralin/absorbant",
+        "llight:coralin/hydrophilic",
+        "llight:coralin/pride",
+        "llight:coralin/oyster",
+        "llight:coralin/excess_flora",
+        "llight:coralin/desiccation",
+        "llight:coralin/bleaching_pollutants"
+    ],
+    "order": 9,
+    "impact": 2,
+    "icon": {
+        "item": "minecraft:brain_coral"
+    },
+    "name": "Coralin",
+    "description": "While being partially made of the sea's flower has its drawbacks, its benefits are peculiar and varying."
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Scream!",
+  "description": "Press [Primary] for a 15-block sonic blast that deals 2.5 hearts of damage. Nearby entities get Nausea for 5 seconds.",
+  "type": "origins:active_self",
+  "cooldown": 200,
+  "hud_render": {
+    "should_render": true
+  },
+  "key": {
+    "key": "key.origins.primary_active"
+  },
+  "condition": {
+    "type": "origins:sneaking",
+    "inverted": true
+  },
+  "entity_action": {
+    "type": "origins:and",
+    "actions": [
+      {
+        "type": "origins:execute_command",
+        "command": "playsound minecraft:entity.warden.sonic_boom master @a[distance=..32] ~ ~ ~ 1 1"
+      },
+      {
+        "type": "origins:raycast",
+        "distance": 15,
+        "block": true,
+        "entity": true,
+        "shape_type": "collider",
+        "fluid_handling": "none",
+        "bientity_action": {
+          "type": "origins:target_action",
+          "action": {
+            "type": "origins:damage",
+            "amount": 5.0,
+            "damage_type": "minecraft:sonic_boom"
+          }
+        },
+        "command_along_ray": "particle minecraft:sonic_boom ~ ~ ~ 0 0 0 0 1 force",
+        "command_step": 1.0
+      },
+      {
+        "type": "origins:area_of_effect",
+        "radius": 15.0,
+        "shape": "sphere",
+        "include_actor": false,
+        "bientity_action": {
+          "type": "origins:target_action",
+          "action": {
+            "type": "origins:apply_effect",
+            "effect": {
+              "effect": "minecraft:nausea",
+              "duration": 100,
+              "amplifier": 0,
+              "is_ambient": true,
+              "show_particles": false,
+              "show_icon": true
+            }
+          }
+        }
+      }
+    ]
+  }
+}

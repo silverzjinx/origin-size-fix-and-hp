@@ -1,0 +1,25 @@
+{
+    "powers": [
+        "llight:sculkan/marcopolo",
+        "llight:sculkan/arise",
+        "llight:sculkan/it_spreads",
+        "llight:sculkan/hive_mind",
+        "llight:sculkan/one_of_us",
+        "llight:sculkan/infestation",
+        "llight:sculkan/stop_sculk_roll",
+        "llight:sculkan/its_us",
+        "llight:sculkan/grounded",
+        "llight:sculkan/sink",
+        "llight:sculkan/assimilate_main",
+        "llight:sculkan/assimilate",
+        "llight:sculkan/2_20",
+        "llight:sculkan/flashbang"
+    ],
+    "order": 25,
+    "impact": 3,
+    "icon": {
+        "item": "minecraft:sculk_catalyst"
+    },
+    "name": "Sculkan",
+    "description": "Once a lonely soul unfortunate enough to meet your fate among the sculk, you were reborn from the ruins and became part of it's collection. Gaeol called upon the caves and you were what answered, a hardened warrior for the horde's collection."
+}

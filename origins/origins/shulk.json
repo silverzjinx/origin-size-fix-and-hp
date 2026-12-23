@@ -1,0 +1,20 @@
+{
+  "loading_priority": 1,
+  "powers": [
+    "llight:shulk/locked",
+    "llight:shulk/scalloping_it",
+    "llight:shulk/kb",
+    "llight:shulk/arise",
+    "origins:shulker_inventory",
+    "origins:natural_armor",
+    "origins:strong_arms",
+    "origins:strong_arms_break_speed",
+    "llight:no_shield",
+    "origins:more_exhaustion"
+  ],
+  "icon": "minecraft:shulker_shell",
+  "order": 26,
+  "impact": 1,
+  "name": "Shulk",
+  "description": "Related to Shulkers, the bodies of the Shulk are outfitted with a protective shell-like skin."
+}

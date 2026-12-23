@@ -1,0 +1,16 @@
+{
+  "powers": [
+  "llight:banshee/scream",
+  "llight:banshee/snap",
+  "llight:banshee/echo",
+  "llight:banshee/all_ears",
+  "llight:banshee/bang",
+  "llight:banshee/slop",
+  "llight:banshee/warden_bond"
+],
+  "icon": "minecraft:echo_shard",
+  "order": 17,
+  "impact": 2,
+  "name": "Banshee",
+  "description": "These ethereal creatures are the forefront of the Sculk, leading many to follow the horrifying screeches they emit."
+}

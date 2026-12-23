@@ -1,0 +1,18 @@
+{
+  "powers": [
+    "llight:ninimbus/skyline",
+    "llight:ninimbus/dark_clouds",
+    "llight:ninimbus/free_spirit",
+    "llight:ninimbus/lighter_than_feathers",
+    "llight:ninimbus/rainbow_rush",
+    "llight:ninimbus/jolted",
+    "llight:ninimbus/squaller"
+  ],
+  "icon": {
+    "item": "minecraft:white_wool"
+  },
+  "order": 2,
+  "impact": 3,
+  "name": "Ninimbus",
+  "description": "High, high, HIGH, among the clouds these excitable creatures live. Known for their pelt which looks near identical to the clouds in the sky, they spend most of their lives never touching the ground. Their erratic behaviours have been known to change weather."
+}
