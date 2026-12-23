@@ -1,0 +1,99 @@
+{
+  "name": "High Ball",
+  "description": "You can double jump and jump higher. You take 6 less fall damage and half damage from flying into walls.",
+  "type": "origins:multiple",
+  "resource": {
+    "type": "origins:resource",
+    "min": 0,
+    "max": 1,
+    "start_value": 0,
+    "hud_render": {
+      "should_render": false,
+      "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_03.png",
+      "bar_index": 23
+    }
+  },
+  "key": {
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "inverted": true,
+          "type": "origins:on_block"
+        },
+        {
+          "type": "origins:resource",
+          "resource": "*:*_resource",
+          "comparison": "!=",
+          "compare_to": 0
+        }
+      ]
+    },
+    "type": "origins:active_self",
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:add_velocity",
+          "y": 0,
+          "space": "world",
+          "client": true,
+          "server": true,
+          "set": true
+        },
+        {
+          "type": "origins:add_velocity",
+          "y": 0.75,
+          "z": 0.3,
+          "space": "local_horizontal",
+          "client": true,
+          "server": true
+        },
+        {
+          "type": "origins:change_resource",
+          "resource": "*:*_resource",
+          "change": -1,
+          "operation": "add"
+        }
+      ]
+    },
+    "cooldown": 5,
+    "hud_render": {
+      "should_render": true
+    },
+    "key": {
+      "key": "key.jump"
+    }
+  },
+  "reset": {
+    "type": "origins:action_on_land",
+    "entity_action": {
+      "type": "origins:change_resource",
+      "resource": "*:*_resource",
+      "change": 1,
+      "operation": "set"
+    }
+  },
+  "fall": {
+    "type": "origins:modify_damage_taken",
+    "modifier": {
+      "operation": "addition",
+      "value": -6
+    },
+    "damage_condition": {
+      "type": "origins:name",
+      "name": "fall"
+    }
+  },
+  "wall_reduction": {
+    "type": "origins:modify_damage_taken",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": -0.5
+    },
+    "damage_condition": {
+      "type": "origins:name",
+      "name": "flyIntoWall"
+    }
+  }
+}
